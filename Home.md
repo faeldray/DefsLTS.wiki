@@ -16,4 +16,4 @@ DefbeatCZ
 |---|---|
 |Code|1.1.A|
 |Wiki|Up to date|
-|Steam|Release 1.1.A ([link](https://github.com/faeldray/DefsLTS/releases/tag/1.1.A))|
+|Steam|Release 1.1.A|
